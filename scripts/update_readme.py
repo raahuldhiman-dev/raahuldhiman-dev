@@ -42,7 +42,7 @@ def main():
         rows.append(f"| [**{name}**]({r['html_url']}) | {desc} | {lang}{stars} | {r['pushed_at'][:10]} |")
     block = "\n".join([
         START,
-        "## 📌 Projects",
+        "## 🆕 Recently updated",
         "",
         "| Project | What it does | Language | Last updated |",
         "|---|---|---|---|",

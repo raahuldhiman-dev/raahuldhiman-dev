@@ -24,6 +24,21 @@ I'm a full-stack software engineer who likes building the hard middle of a produ
 - 🤖 **Interested in:** RAG and LLM tooling, distributed systems, developer experience
 - 🌍 **Based in India**, open to remote roles
 
+## 📌 Featured Projects
+
+| Project | What it does | Tech |
+|---|---|---|
+| [**rag-chatbot**](https://github.com/raahuldhiman-dev/rag-chatbot) | RAG document Q&A chatbot with OpenAI and a vector store | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) |
+| [**voice-ai-assistant**](https://github.com/raahuldhiman-dev/voice-ai-assistant) | Voice-enabled GPT-4 personal AI assistant | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenAI](https://img.shields.io/badge/GPT--4-412991?style=flat-square&logo=openai&logoColor=white) |
+| [**stock-price-predictor**](https://github.com/raahuldhiman-dev/stock-price-predictor) | Machine learning model that predicts stock prices | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![ML](https://img.shields.io/badge/Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) |
+| [**aws-face-detection-aws-s3**](https://github.com/raahuldhiman-dev/aws-face-detection-aws-s3) | Face detection pipeline on AWS with S3 | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![S3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white) |
+| [**full-featured-calculator-python**](https://github.com/raahuldhiman-dev/full-featured-calculator-python) | Full-featured calculator application | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**raahuldhiman-dev.github.io**](https://github.com/raahuldhiman-dev/raahuldhiman-dev.github.io) | My developer portfolio website | ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+
+<div align="center">
+  <a href="https://github.com/raahuldhiman-dev?tab=repositories"><img src="https://img.shields.io/badge/View%20all%20repositories-0e75b6?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
+</div>
+
 <!-- PROJECTS:START -->
 ## 📌 Projects
 
