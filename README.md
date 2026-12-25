@@ -40,18 +40,17 @@ I'm a full-stack software engineer who likes building the hard middle of a produ
 </div>
 
 <!-- PROJECTS:START -->
-## 📌 Projects
+## 🆕 Recently updated
 
 | Project | What it does | Language | Last updated |
 |---|---|---|---|
 | [**mirro**](https://github.com/raahuldhiman-dev/mirro) | Mirro: realtime collaborative whiteboard with an AI facilitator. Yjs CRDT sync, offline merge, role-based access, async AI worker (cluster, diagram, summarise). | TypeScript | 2026-12-24 |
 | [**rag-chatbot**](https://github.com/raahuldhiman-dev/rag-chatbot) | RAG document Q&A chatbot with OpenAI + vector store | Python | 2026-12-02 |
-| [**google-docs-mirror**](https://github.com/raahuldhiman-dev/google-docs-mirror) | Google Docs-style collaborative editor clone (TypeScript, deployed on Vercel) | TypeScript | 2026-11-11 |
-| [**stock-price-predictor**](https://github.com/raahuldhiman-dev/stock-price-predictor) | LSTM-based stock price forecasting with a web front end (Python) | Python | 2026-11-24 |
 | [**voice-ai-assistant**](https://github.com/raahuldhiman-dev/voice-ai-assistant) | Voice-enabled GPT-4 personal AI assistant (Python) | Python | 2026-08-01 |
-| [**aws-face-detection-aws-s3**](https://github.com/raahuldhiman-dev/aws-face-detection-aws-s3) | Face detection pipeline on AWS: S3 uploads processed with Rekognition (Python) | - | 2025-10-02 |
 | [**cloud-devops-service**](https://github.com/raahuldhiman-dev/cloud-devops-service) | Containerized service with Docker + GitHub Actions CI/CD | JavaScript | 2026-08-01 |
 | [**stock-predictor-capstone**](https://github.com/raahuldhiman-dev/stock-predictor-capstone) | Research-grade stock forecasting with backtesting (Python) | Python | 2026-08-01 |
+| [**react-showcase-app**](https://github.com/raahuldhiman-dev/react-showcase-app) | Production-grade React (Next.js) showcase application | TypeScript | 2026-08-01 |
+| [**ml-computer-vision**](https://github.com/raahuldhiman-dev/ml-computer-vision) | Computer vision training + serving pipeline (Python/ML) | Python | 2026-08-01 |
 
 <div align="center"><a href="https://github.com/raahuldhiman-dev?tab=repositories"><img src="https://img.shields.io/badge/All%20repositories-0e75b6?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a></div>
 <!-- PROJECTS:END -->
