@@ -44,7 +44,7 @@ I'm a full-stack software engineer who likes building the hard middle of a produ
 
 | Project | What it does | Language | Last updated |
 |---|---|---|---|
-| [**mirro**](https://github.com/raahuldhiman-dev/mirro) | Mirro: realtime collaborative whiteboard with an AI facilitator. Yjs CRDT sync, offline merge, role-based access, async AI worker (cluster, diagram, summarise). | TypeScript | 2026-12-24 |
+| [**mirro**](https://github.com/raahuldhiman-dev/mirro) | Mirro: realtime collaborative whiteboard with an AI facilitator. Yjs CRDT sync, offline merge, role-based access, async AI worker (cluster, diagram, summarise). | TypeScript | 2026-12-27 |
 | [**rag-chatbot**](https://github.com/raahuldhiman-dev/rag-chatbot) | RAG document Q&A chatbot with OpenAI + vector store | Python | 2026-12-02 |
 | [**voice-ai-assistant**](https://github.com/raahuldhiman-dev/voice-ai-assistant) | Voice-enabled GPT-4 personal AI assistant (Python) | Python | 2026-08-01 |
 | [**cloud-devops-service**](https://github.com/raahuldhiman-dev/cloud-devops-service) | Containerized service with Docker + GitHub Actions CI/CD | JavaScript | 2026-08-01 |
